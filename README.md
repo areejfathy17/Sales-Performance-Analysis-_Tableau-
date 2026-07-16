@@ -3,7 +3,10 @@
 This project presents an interactive dashboard built using **Tableau**, focusing on the **sales performance of a retail business**. The dashboard highlights key metrics such as total sales, profit, discounts, and regional performance across various product categories and customer segments.
 
 ---
+## Dashboard Preview
 
+![Dashboard Preview](https://github.com/areejfathy17/sales-dashboard-excel/blob/main/Sales%20Dashboard.png)
+---
 ## 🧾 Dataset
 
 The dataset represents **retail transaction data**, including:
