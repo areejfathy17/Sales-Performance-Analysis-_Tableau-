@@ -5,7 +5,7 @@ This project presents an interactive dashboard built using **Tableau**, focusing
 ---
 ## Dashboard Preview
 
-![Dashboard Preview](https://github.com/areejfathy17/sales-dashboard-excel/blob/main/Sales%20Dashboard.png)
+![Dashboard Preview](https://github.com/areejfathy17/Sales-Performance-Analysis-_Tableau-/blob/main/dashboard_v2.png)
 ---
 ## 🧾 Dataset
 
